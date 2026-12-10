@@ -61,6 +61,14 @@ Local-first workflow that turns long videos into reviewed vertical clips for cre
 **My role:** product architecture, media pipeline, local/cloud execution boundaries and operational safety.<br />
 [Founder Beta →](https://autocortes.com)
 
+### [Worktree Sweeper](https://sweeper.je4ndev.com) · LIVE
+
+Local-first tray app, JSON CLI and MCP server that finds orphaned AI coding agent worktrees, stale sessions and build caches, locking live PIDs and uncommitted Git trees before cleaning to Recycle Bin / Trash.
+
+**Proof:** live landing, Microsoft Store release (`9P7XF885JGXQ`), npm package (`worktree-sweeper`) and direct Windows, macOS and Linux installers.<br />
+**My role:** founder-engineer covering Rust/Tauri core, scanner safety gates, CLI/MCP protocol, licensing API and multi-OS release.<br />
+[Live product →](https://sweeper.je4ndev.com) · [Microsoft Store →](https://apps.microsoft.com/detail/9P7XF885JGXQ) · [npm →](https://www.npmjs.com/package/worktree-sweeper)
+
 > Production code is private where it contains commercial workflows or operational infrastructure. Every project above has a live public surface or inspectable case study.
 
 ## More products and private R&D
