@@ -31,9 +31,9 @@ Transactional email API compatible with the Resend SDK, running on Amazon SES. O
 
 ### [URLPivot](https://urlpivot.app) · LIVE
 
-Smart link management, editable destinations, Smart Routing (device, schedule & A/B), dynamic QR codes, link-in-bio Pages with lead capture, and a native MCP server (\https://urlpivot.app/api/agent/mcp\, OAuth 2.1 + scoped workspace tokens) for AI agents.
+Smart link management, editable destinations, Smart Routing (device, schedule & A/B), dynamic QR codes, link-in-bio Pages with lead capture, and a native MCP server (`https://urlpivot.app/api/agent/mcp`, OAuth 2.1 + scoped workspace tokens) for AI agents.
 
-**Proof:** live SaaS in English and Portuguese, interactive QR demo, public \/llms.txt\ + \/llms-full.txt\ and 30-tool MCP HTTP server.<br />
+**Proof:** live SaaS in English and Portuguese, interactive QR demo, public `/llms.txt` + `/llms-full.txt` and 30-tool MCP HTTP server.<br />
 **My role:** founder-engineer covering product direction, multi-tenant architecture, Smart Routing, MCP/OAuth 2.1, Stripe billing, production ops and QA.<br />
 [Live product →](https://urlpivot.app) · [MCP & Agents →](https://urlpivot.app/en/agents) · [Official Page →](https://urlpivot.app/p/urlpivot)
 
