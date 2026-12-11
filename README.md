@@ -29,6 +29,14 @@ Transactional email API compatible with the Resend SDK, running on Amazon SES. O
 **My role:** product direction, API and infrastructure engineering, SDK compatibility, release and acceptance QA.<br />
 [Live product →](https://mepmail.je4ndev.com) · [Source →](https://github.com/JE4NVRG/mepmail)
 
+### [URLPivot](https://urlpivot.app) · LIVE
+
+Smart link management, editable destinations, Smart Routing (device, schedule & A/B), dynamic QR codes, link-in-bio Pages with lead capture, and a native MCP server (\https://urlpivot.app/api/agent/mcp\, OAuth 2.1 + scoped workspace tokens) for AI agents.
+
+**Proof:** live SaaS in English and Portuguese, interactive QR demo, public \/llms.txt\ + \/llms-full.txt\ and 30-tool MCP HTTP server.<br />
+**My role:** founder-engineer covering product direction, multi-tenant architecture, Smart Routing, MCP/OAuth 2.1, Stripe billing, production ops and QA.<br />
+[Live product →](https://urlpivot.app) · [MCP & Agents →](https://urlpivot.app/en/agents) · [Official Page →](https://urlpivot.app/p/urlpivot)
+
 ### [FullCommerce360](https://fullcommerce360.com) · LIVE
 
 Marketplace operations for Mercado Livre: research and margin, listing preparation, orders, stock and customer context with human approval before publishing.
